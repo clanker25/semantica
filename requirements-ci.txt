@@ -1408,9 +1408,9 @@ faker==40.37.0 \
     --hash=sha256:a92dff7f310e61fb544c61720e15edb2e7448bc33d15a321a99e9ab7b94abf54 \
     --hash=sha256:ddbafa55c94d5b69c08ced3a7f202614204a02e07ba6548c729b8d18acc0b490
     # via polyfactory
-falkordb==1.7.1 \
-    --hash=sha256:09dd89dfb668c6fe7741c0ec67fcdb5c7a4b009e87f065a644199170f4fa5766 \
-    --hash=sha256:0e62d535edd5abf7b6d35e2493fba71118734313436ff803fcd5d1b20e9e2194
+falkordb==1.8.2 \
+    --hash=sha256:244dc61daf5e366a8455cea916e4cf58777273129a9d7dee657c5a3ee4e18bf7 \
+    --hash=sha256:a6588c3b5ba21985372ad73620eb2d83183483ba9bc78e261b62a107ca20e418
     # via semantica (pyproject.toml)
 fastapi==0.141.1 \
     --hash=sha256:bfb91aa2d334c61cb35ba9a116fc123b3d3df31640b801cf57a7a78ec3f603b3 \
