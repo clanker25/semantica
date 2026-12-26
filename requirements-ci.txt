@@ -2157,9 +2157,9 @@ ipywidgets==8.1.9 \
     # via
     #   semantica (pyproject.toml)
     #   jupyter
-ismember==1.2.0 \
-    --hash=sha256:2263aaaad010e29b7a71bd6a6740e6c925d66574051a49ecaa7d1d213414c9b2 \
-    --hash=sha256:8ad61db70946ccf312be5779e0f17a6b08e32012b947ec30c03836f316853a9b
+ismember==1.2.1 \
+    --hash=sha256:45c8399bf36c99933706507a60b7ee29ed2b6919c03b63504ebd90000b032aa4 \
+    --hash=sha256:e99bc87d6b1b92a4d75809e48e8206a6b17af223331506597071da82098b1b4e
     # via
     #   d3blocks
     #   d3graph
